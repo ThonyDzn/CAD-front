@@ -3,7 +3,7 @@ header {
   display: flex;
   align-items: center;
  justify-content: space-between;
-  padding: 10px 25px;
+  padding: 20px 25px;
   border-bottom: var(--yellowAccent) 2px solid;
   z-index: 1;
   position: sticky; top: 0;
@@ -16,16 +16,19 @@ header {
 }
 
 .logo h1 {
-  font-size: 2em;
+  font-size: 2.2em;
   color: var(--black);
   margin-left: 10px;
 }
 
 header img {
-  width: 50px;
+  width: 55px;
   height: auto;
 }
 
+.pages-item {
+  font-size: 1.30em;
+}
 
 nav ul {
   display: flex;
@@ -33,15 +36,20 @@ nav ul {
   gap: 20px;
 }
 
-nav ul li a {
-  text-decoration: none;
-  color: var(--black);
+nav ul li {
   display: flex;
   gap: 5px;
+  text-decoration: none;
+  color: var(--black);
+}
+
+nav ul a {
+  text-decoration: none;
+  color: var(--black);
 }
 
 nav ul li h1 {
-  font-size: 1.2em;
+  font-size: 1.35em;
 }
 
 .user-item a{

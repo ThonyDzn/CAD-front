@@ -1,9 +1,12 @@
 import './Login.css'
+import './index.css'
+import Footer from "./components/Footer"
 
 function Login() {
 
     return (
-        <main className="login-page">
+        <>
+        <main className="login-page main" >
             <section className="login-container">
                 <h1>Entrar</h1>
                 <form className="login-form"
@@ -34,6 +37,8 @@ function Login() {
                 </p>
             </section>
         </main>
+        <Footer />
+        </>
     );
 }
 
