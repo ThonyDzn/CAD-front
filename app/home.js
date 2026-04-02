@@ -1,9 +1,8 @@
-import './index.css'
-import './Home.css'
-import Header from "./components/Header"
-import Footer from "./components/Footer"
+import "./globals.css";
+import Footer from "./components/footer/page";
+import Header from "./components/header/page";
 
-function Home() {
+export default function Home() {
 
   return (
     <>
@@ -17,5 +16,3 @@ function Home() {
     </>
   )
 }
-
-export default Home

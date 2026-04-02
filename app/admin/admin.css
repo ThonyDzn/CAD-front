@@ -1,0 +1,108 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.title-adm {
+  font-size: 2em;
+  align-self: center;
+  margin-bottom: 1em;
+}
+
+.user-dashboard {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.users {
+    list-style: none;
+    padding: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    justify-content: center;
+    max-width: 90%;
+    
+}
+
+.users-item {
+    width: 300px;
+    border: 2px solid var(--yellowAccent);
+    padding: 15px;
+    cursor: pointer;
+    background-color: var(--colorBG);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.users-item:hover {
+    background-color: var(--yellowAccent);
+}
+
+.user-info p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.dropdown-menu {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.dropdown-menu label {
+    font-weight: 600;
+    color: var(--black);
+}
+
+.dropdown-menu select {
+    padding: 8px;
+    border: 1px solid var(--yellowAccent);
+    border-radius: 5px;
+    background-color: var(--colorBG);
+    font-family: 'Open Sans', sans-serif;
+}
+
+.dropdown-menu button {
+    background-color: var(--orangeAccent);
+    color: var(--colorBG);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.dropdown-menu button:hover {
+    background-color: var(--blueAccent);
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.modal {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    min-width: 300px;
+}

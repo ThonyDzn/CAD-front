@@ -21,8 +21,13 @@ header {
   margin-left: 10px;
 }
 
+a {
+  text-decoration: none;
+  color: var(--black);
+}
+
 header img {
-  width: 55px;
+  /* width: 50px; */
   height: auto;
 }
 
