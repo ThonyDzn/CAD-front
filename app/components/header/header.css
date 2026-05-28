@@ -78,3 +78,33 @@ nav ul li h1 {
 
 }
 
+#user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#user-name {
+  font-size: 1.1em;
+  color: var(--black);
+}
+
+#logout-button {
+  border: 1px solid var(--yellowAccent);
+  padding: 7px 17px;
+  border-radius: 350px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#logout-button:hover {
+  background-color: var(--yellowAccent);
+}
+
+#logout {
+  font-size: 1.1em;
+  color: var(--black);
+}
+

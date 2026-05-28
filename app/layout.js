@@ -1,22 +1,23 @@
 import "./globals.css";
 import Footer from "./components/footer/page";
 import Header from "./components/header/page";
+import { AuthProvider } from "./lib/auth-context";
 
 export const metadata = {
   title: "CADê",
-  description: "Aplicação web para gerar automaticamente documentações técnicas",
+  description: "Sistema de processamento DXF",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <>
-    <Header /> 
     <html lang="pt-BR">
-
-      <body>{children}</body>
-
+      <body>
+        <AuthProvider>
+          <Header />
+          {children}
+          <Footer />
+        </AuthProvider>
+      </body>
     </html>
-    <Footer />
-    </>
   );
 }

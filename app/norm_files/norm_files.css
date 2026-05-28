@@ -1,0 +1,38 @@
+.norm-files-page {
+    align-items: center;
+    padding: 0 2rem 2rem;
+}
+
+.title-norm-files {
+    font-size: 2em;
+    margin: 1rem 0;
+}
+
+.item-category {
+    font-weight: 400;
+    color: #888;
+    font-size: 0.9em;
+}
+
+.item-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.toggle-btn {
+    background-color: var(--blueAccent);
+    color: var(--colorBG);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+
+.toggle-btn:hover {
+    opacity: 0.85;
+}

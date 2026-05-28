@@ -11,6 +11,79 @@ main {
   margin-bottom: 1em;
 }
 
+.create-user-section {
+    width: 100%;
+    max-width: 500px;
+    border: 2px solid var(--yellowAccent);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    background-color: var(--colorBG);
+}
+
+.create-user-section h2 {
+    font-size: 1.4em;
+    margin-bottom: 1rem;
+}
+
+.create-user-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.create-user-form input[type='text'],
+.create-user-form input[type='email'],
+.create-user-form input[type='password'] {
+    padding: 0.5rem;
+    border: 1px solid var(--yellowAccent);
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.create-user-form button {
+    background-color: var(--orangeAccent);
+    color: var(--colorBG);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 35px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    transition: background-color 0.3s;
+}
+
+.create-user-form button:hover {
+    background-color: var(--blueAccent);
+}
+
+.create-user-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-error {
+    color: #d32f2f;
+    background-color: #fdecea;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95em;
+}
+
+.admin-success {
+    color: #2e7d32;
+    background-color: #edf7ee;
+    border: 1px solid #c8e6c9;
+    border-radius: 4px;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95em;
+}
+
 .user-dashboard {
     display: flex;
     justify-content: center;
@@ -26,7 +99,7 @@ main {
 
     justify-content: center;
     max-width: 90%;
-    
+
 }
 
 .users-item {
